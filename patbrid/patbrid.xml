@@ -17,7 +17,7 @@ https://hub.docker.com/r/mgoodings/patbrid/</Overview>
   <Category>Downloaders:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/9Wnjq7l.png</Icon>
+  <Icon>https://raw.githubusercontent.com/DatPat/unraid-templates/main/images/shared-9wnjq7l-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

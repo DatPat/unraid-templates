@@ -17,7 +17,7 @@ https://hub.docker.com/r/datpat/premiumizearr/</Overview>
   <Category>Downloaders:</Category>
   <WebUI>http://[IP]:[PORT:8182]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/y1D2enH.png</Icon>
+  <Icon>https://raw.githubusercontent.com/DatPat/unraid-templates/main/images/shared-y1d2enh-icon.png</Icon>
   <ExtraParams>--user 99</ExtraParams>
   <PostArgs/>
   <CPUset/>

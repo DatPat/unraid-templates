@@ -15,7 +15,7 @@ Works with nzbs, torrents and magnet files. Simply put such a file into the blac
   <Category>Downloaders:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/dKuFDg5.png</Icon>
+  <Icon>https://raw.githubusercontent.com/DatPat/unraid-templates/main/images/offcloud-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
